@@ -28,7 +28,11 @@ If you’ve downloaded a project, open PowerShell or Windows Terminal and run:
 python "C:\path\to\the\folder\THE_FILE_NAME.py"
 ```
 
-Replace `C:\path\to\the\folder` with the folder where you saved the file, and `THE_FILE_NAME.py` with the file’s name.
+Replace `C:\path\to\the\folder` with the folder where you saved the file, and `THE_FILE_NAME.py` with the file’s name. most of the time it is
+
+`c:\Downloads\"im learning python"`
+
+the last bit is in quotation marks because you cant use spaces normally in commands
 
 ## Projects
 
